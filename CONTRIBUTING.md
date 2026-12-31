@@ -14,7 +14,7 @@ Run these before every commit (pre-commit handles this automatically after `uv r
 
 ```bash
 uv run ruff check .          # lint
-uv run mypy .                # type check (strict)
+uv run pyright .             # type check (strict)
 uv run pytest -m "not live"  # fast mocked tests
 ```
 
